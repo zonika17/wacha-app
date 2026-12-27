@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Wacha</title>
+<meta name="description" content="Cuida a tu gente sin culpa: cumpleaños, lo que les gusta y regalos en grupo.">
+<meta name="theme-color" content="#D2363F">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600;700&family=Caveat:wght@600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="demo" class="demo" hidden>Modo demo: lo que guardes se queda solo en este navegador. Para cuentas con email, conecta Supabase en config.js.</div>
+<header class="top" id="cabecera" hidden>
+  <div class="wrap">
+    <a class="brand" href="#jardin" aria-label="Inicio">
+      <svg viewBox="0 0 100 100" width="30" height="30" aria-hidden="true"><path d="M50 96C38 82 12 66 12 42a38 38 0 1 1 76 0c0 24-26 40-38 54z" fill="#F9A3A3"/><circle cx="50" cy="42" r="31" fill="#FA6061"/><path d="M50 86C26 68 16 56 22 44c5-10 20-10 28 0 8-10 23-10 28 0 6 12-4 24-28 42z" fill="#fff"/><circle cx="41" cy="27" r="5.5" fill="none" stroke="#fff" stroke-width="3"/><circle cx="59" cy="27" r="5.5" fill="none" stroke="#fff" stroke-width="3"/></svg>
+      <span id="nombre-app">Wacha</span>
+    </a>
+    <nav class="tabs" aria-label="Secciones">
+      <a href="#jardin" data-tab="jardin">Jardín</a>
+      <a href="#hoy" data-tab="hoy">Hoy</a>
+      <a href="#amigas" data-tab="amigas">Mis amigas</a>
+      <a href="#regalos" data-tab="regalos">Regalos</a>
+      <a href="#cuenta" data-tab="cuenta" class="menu-cuenta" aria-label="Mi cuenta">👤</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <div id="status" hidden></div>
+  <div id="view"><div class="empty"><div class="hand">Abriendo…</div></div></div>
+</main>
+<div id="overlay" class="overlay" hidden><div class="modal" id="modal" role="dialog" aria-modal="true"></div></div>
+<div id="toast" class="toast" hidden></div>
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
